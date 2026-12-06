@@ -1,10 +1,10 @@
-# O rito
+# rito-academico — O rito
 
 **O percurso acadêmico no Brasil, da iniciação científica ao pós-doutorado.**
 
 Projeto de iniciação científica que estuda como se forma uma pesquisadora ou um pesquisador no Brasil: graduação com IC, mestrado, doutorado, pós-doutorado e carreira. O resultado público é um guia aberto, publicado no GitHub Pages.
 
-🔗 **Guia:** https://saulofilho.github.io/o-rito/
+🔗 **Guia:** https://saulofilho.github.io/rito-academico/
 📄 **Plano de trabalho:** [`plano/plano-de-trabalho.md`](plano/plano-de-trabalho.md)
 
 ---
@@ -80,7 +80,7 @@ Vigência de 1º/9/2026 a 31/8/2027 (ciclo PIBIC).
 ## Estrutura do repositório
 
 ```
-o-rito/
+rito-academico/
 ├── index.html                 # o guia (site estático, um arquivo)
 ├── favicon.svg
 ├── plano/
@@ -113,16 +113,16 @@ e abrir http://localhost:8951.
 
 ## Publicar no GitHub Pages
 
-1. Crie o repositório **`o-rito`** vazio no GitHub, sem README, licença ou `.gitignore`.
+1. Crie o repositório **`rito-academico`** vazio no GitHub, sem README, licença ou `.gitignore`.
 2. Ligue o repositório local e envie:
 
    ```bash
-   git remote add origin git@github.com:saulofilho/o-rito.git
+   git remote add origin git@github.com:saulofilho/rito-academico.git
    git push -u origin main
    ```
 
 3. No GitHub, abra **Settings → Pages**. Em *Build and deployment* escolha **Source: Deploy from a branch**, **Branch: `main`**, pasta **`/ (root)`**, e salve.
-4. Em um ou dois minutos o guia fica em https://saulofilho.github.io/o-rito/.
+4. Em um ou dois minutos o guia fica em https://saulofilho.github.io/rito-academico/.
 
 O arquivo `.nojekyll` desliga o Jekyll, então o Pages publica os arquivos exatamente como estão.
 
