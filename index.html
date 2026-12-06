@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O rito — o percurso acadêmico no Brasil</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="O rito — o percurso acadêmico no Brasil">
+<meta property="og:description" content="Guia aberto: iniciação científica, mestrado, doutorado, pós-doutorado e carreira no Brasil.">
+<meta name="description" content="Guia aberto do percurso acadêmico no Brasil: iniciação científica, mestrado, doutorado, pós-doutorado e carreira.">
+<style>
+  :root{
+    --papel:#f3ede0; --papel2:#e9e0cc; --tinta:#1d1b17; --cinza:#6b6457;
+    --carimbo:#b3261e; --azul:#1f3f8f; --linha:#cfc4ab;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--papel);color:var(--tinta);font:18px/1.6 var(--serif);
+    background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(31,63,143,.06) 31px 32px)}
+  a{color:var(--azul)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header.capa{border-bottom:2px solid var(--tinta);padding:56px 0 40px;position:relative}
+  .protocolo{font:13px/1.4 var(--mono);color:var(--cinza);letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(56px,11vw,128px);line-height:.9;margin:.2em 0 .15em;letter-spacing:-.03em}
+  .sub{font-size:22px;max-width:36em;margin:0}
+  .carimbo{position:absolute;right:24px;top:56px;transform:rotate(-8deg);border:3px double var(--carimbo);
+    color:var(--carimbo);font:700 14px/1.2 var(--mono);padding:10px 14px;text-transform:uppercase;letter-spacing:.1em;opacity:.85}
+  nav.indice{font:14px/1.9 var(--mono);padding:18px 0;border-bottom:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:4px 22px}
+  nav.indice a{text-decoration:none;color:var(--tinta)}
+  nav.indice a:hover{color:var(--carimbo)}
+  section{padding:56px 0 24px;border-bottom:1px solid var(--linha)}
+  h2{font:700 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--carimbo);margin:0 0 8px}
+  h3.titulo{font-size:36px;line-height:1.1;margin:0 0 20px}
+  p.nota{font:14px/1.5 var(--mono);color:var(--cinza)}
+  /* linha do tempo */
+  ol.rito{list-style:none;margin:28px 0 0;padding:0;counter-reset:etapa}
+  ol.rito>li{counter-increment:etapa;display:grid;grid-template-columns:90px 1fr;gap:0 24px;padding:22px 0;border-top:1px dashed var(--linha)}
+  ol.rito>li::before{content:counter(etapa,decimal-leading-zero);font:700 44px/1 var(--mono);color:var(--azul)}
+  .etapa h4{font-size:26px;margin:0 0 4px}
+  .etapa .meta{font:13px/1.6 var(--mono);color:var(--cinza);margin-bottom:10px}
+  .etapa dl{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;margin:0;font-size:16px}
+  .etapa dt{font:600 13px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--cinza)}
+  .etapa dd{margin:0}
+  /* tabela */
+  table{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--linha);vertical-align:top}
+  th{font:600 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--cinza)}
+  td.valor{font-family:var(--mono);white-space:nowrap}
+  /* funil */
+  .funil{margin-top:20px;display:grid;gap:8px}
+  .funil div{background:var(--papel2);border:1px solid var(--linha);padding:12px 16px;font:14px/1.3 var(--mono);
+    display:flex;justify-content:space-between;gap:16px;margin:0 auto;min-width:min(300px,100%);white-space:nowrap}
+  .funil span.pend{color:var(--carimbo)}
+  /* glossario e regras */
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:20px}
+  .ficha{background:#fbf8f1;border:1px solid var(--linha);padding:16px 18px;box-shadow:3px 3px 0 var(--papel2)}
+  .ficha b{display:block;font:700 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+  .ficha p{margin:0;font-size:16px}
+  ol.regras{padding-left:1.4em}
+  ol.regras li{margin:0 0 12px}
+  footer{padding:40px 0 64px;font:13px/1.7 var(--mono);color:var(--cinza)}
+  @media (max-width:640px){
+    .carimbo{position:static;display:inline-block;margin-bottom:16px}
+    ol.rito>li{grid-template-columns:1fr}
+    .etapa dl{grid-template-columns:1fr}
+    table{font-size:14px}
+  }
+</style>
+</head>
+<body>
+<header class="capa">
+  <div class="wrap">
+    <div class="carimbo">Versão de trabalho<br>dez · 2026</div>
+    <div class="protocolo">Projeto de iniciação científica · Guia aberto</div>
+    <h1>O rito</h1>
+    <p class="sub">Como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado. Este guia reúne as etapas, as regras, o dinheiro e o que ninguém escreve.</p>
+  </div>
+</header>
+
+<div class="wrap">
+<nav class="indice" aria-label="Índice">
+  <a href="#percurso">01 Percurso</a>
+  <a href="#bolsas">02 Bolsas</a>
+  <a href="#funil">03 Funil</a>
+  <a href="#estruturas">04 Estruturas</a>
+  <a href="#regras">05 Regras não escritas</a>
+  <a href="#fora">06 Lá fora</a>
+  <a href="#sobre">07 Sobre</a>
+</nav>
+
+<section id="percurso">
+  <h2>01 · Percurso</h2>
+  <h3 class="titulo">As etapas, uma a uma</h3>
+  <ol class="rito">
+    <li><div class="etapa">
+      <h4>Iniciação científica no ensino médio</h4>
+      <div class="meta">opcional · 12 meses</div>
+      <dl>
+        <dt>Entrada</dt><dd>Edital da escola em parceria com uma universidade ou instituto.</dd>
+        <dt>Financiamento</dt><dd>PIBIC-EM (CNPq).</dd>
+        <dt>Produto</dt><dd>Relatório e apresentação.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Graduação e iniciação científica</h4>
+      <div class="meta">ciclos de 12 meses · geralmente setembro a agosto</div>
+      <dl>
+        <dt>Entrada</dt><dd>Achar um orientador e concorrer no edital interno da universidade com um plano de trabalho.</dd>
+        <dt>Financiamento</dt><dd>PIBIC, PIBITI e PIBIC-Af (CNPq), bolsas de IC das FAPs e da própria instituição, PET. Também existe IC voluntária, sem bolsa.</dd>
+        <dt>Produto</dt><dd>Relatório parcial e final, painel no congresso de IC; às vezes um resumo ou artigo.</dd>
+        <dt>Saída</dt><dd>TCC, diploma e um Currículo Lattes com o que foi feito.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Mestrado acadêmico</h4>
+      <div class="meta">24 meses</div>
+      <dl>
+        <dt>Entrada</dt><dd>Processo seletivo de cada programa: projeto, prova escrita, proficiência em inglês, análise do Lattes e entrevista. Algumas áreas usam exames nacionais (ANPAD em Administração, ANPEC em Economia).</dd>
+        <dt>Financiamento</dt><dd>Bolsa CAPES ou CNPq, distribuída pelo programa; bolsas de FAPs. Nem todo aprovado recebe bolsa.</dd>
+        <dt>Produto</dt><dd>Disciplinas (créditos), estágio docência quando há bolsa CAPES, exame de qualificação, dissertação.</dd>
+        <dt>Saída</dt><dd>Defesa pública diante de uma banca e título de mestre.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Mestrado profissional</h4>
+      <div class="meta">24 meses · voltado a quem já atua na área</div>
+      <dl>
+        <dt>Entrada</dt><dd>Seleção do programa; muitas vezes ligada à atuação profissional.</dd>
+        <dt>Financiamento</dt><dd>Raramente tem bolsa; alguns são pagos ou financiados por redes, como os PROF em rede nacional para professores.</dd>
+        <dt>Produto</dt><dd>Trabalho de conclusão aplicado: produto, protocolo, material didático, software.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Doutorado</h4>
+      <div class="meta">48 meses · existe o doutorado direto, sem mestrado</div>
+      <dl>
+        <dt>Entrada</dt><dd>Seleção com projeto mais maduro e, em geral, produção prévia.</dd>
+        <dt>Financiamento</dt><dd>CAPES, CNPq, FAPs. O doutorado sanduíche (CAPES PDSE e equivalentes) financia de 6 a 12 meses no exterior.</dd>
+        <dt>Produto</dt><dd>Créditos, exame de qualificação, artigos (exigidos em muitos programas), tese.</dd>
+        <dt>Saída</dt><dd>Defesa diante de uma banca com membros externos e título de doutor.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Pós-doutorado</h4>
+      <div class="meta">1 a 3 anos · não é título, é estágio</div>
+      <dl>
+        <dt>Entrada</dt><dd>Candidatura com um supervisor e um projeto, em chamadas do CNPq, das FAPs ou de programas da CAPES.</dd>
+        <dt>Financiamento</dt><dd>CNPq (PDJ, PDS), FAPESP (PD) e outras FAPs; projetos com financiamento próprio.</dd>
+        <dt>Produto</dt><dd>Artigos, coorientação, às vezes aulas.</dd>
+      </dl></div></li>
+    <li><div class="etapa">
+      <h4>Carreira</h4>
+      <div class="meta">concurso, institutos ou mercado</div>
+      <dl>
+        <dt>Universidade pública</dt><dd>Concurso público para docente: prova escrita, prova didática, análise de títulos e, às vezes, defesa de memorial. Regime de dedicação exclusiva (DE) é o mais comum.</dd>
+        <dt>Outros caminhos</dt><dd>Institutos de pesquisa, universidades privadas, P&amp;D em empresas, gestão de ciência.</dd>
+        <dt>Mais tarde</dt><dd>Bolsa de Produtividade em Pesquisa (PQ) do CNPq; credenciamento como orientador na pós-graduação.</dd>
+      </dl></div></li>
+  </ol>
+</section>
+
+<section id="bolsas">
+  <h2>02 · Bolsas</h2>
+  <h3 class="titulo">Quanto se recebe</h3>
+  <table>
+    <thead><tr><th>Nível</th><th>Agência</th><th>Mensal</th><th>Fonte e situação</th></tr></thead>
+    <tbody>
+      <tr><td>IC ensino médio (PIBIC-EM)</td><td>CNPq</td><td class="valor">R$ 300</td><td>Editais de 2026 (UFV)</td></tr>
+      <tr><td>IC graduação (PIBIC/PIBITI)</td><td>CNPq</td><td class="valor">R$ 700</td><td>Editais de 2026 (IFB, CNEN, UFMG)</td></tr>
+      <tr><td>Mestrado</td><td>CAPES</td><td class="valor">R$ 2.100</td><td>FAQ CAPES, maio de 2026</td></tr>
+      <tr><td>Doutorado</td><td>CAPES</td><td class="valor">R$ 3.100</td><td>FAQ CAPES, maio de 2026</td></tr>
+      <tr><td>Mestrado / doutorado</td><td>CNPq</td><td class="valor">a conferir</td><td>Blogs citam reajuste em 2025; sem confirmação oficial</td></tr>
+      <tr><td>Pós-doutorado</td><td>CNPq / FAPs</td><td class="valor">a conferir</td><td>Varia por modalidade e por fundação</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Valores consultados em 6/12/2026. Os níveis federais tiveram o último reajuste geral em 2023; algumas FAPs pagam mais. Cada linha deve ser confirmada na tabela oficial da agência antes de citar.</p>
+</section>
+
+<section id="funil">
+  <h2>03 · Funil</h2>
+  <h3 class="titulo">Quantos chegam a cada etapa</h3>
+  <p>O funil será montado com dados abertos da CAPES (GEOCAPES e Dados Abertos/Sucupira) e do CNPq, para três grandes áreas: Exatas e da Terra, Humanas e Saúde. Nenhum número entra aqui antes de ser gerado pelos scripts do projeto.</p>
+  <div class="funil" aria-label="Funil do percurso, dados em coleta">
+    <div style="width:100%">Bolsas de IC <span class="pend">em coleta</span></div>
+    <div style="width:82%">Matrículas no mestrado <span class="pend">em coleta</span></div>
+    <div style="width:64%">Títulos de mestre <span class="pend">em coleta</span></div>
+    <div style="width:48%">Matrículas no doutorado <span class="pend">em coleta</span></div>
+    <div style="width:34%">Títulos de doutor <span class="pend">em coleta</span></div>
+    <div style="width:22%">Bolsas de pós-doc <span class="pend">em coleta</span></div>
+  </div>
+  <p class="nota">A largura das faixas é só ilustrativa. Os dados descrevem estoques por ano, não acompanham pessoas: o funil compara níveis, não mede evasão individual.</p>
+</section>
+
+<section id="estruturas">
+  <h2>04 · Estruturas</h2>
+  <h3 class="titulo">Palavras que aparecem no caminho</h3>
+  <div class="grade">
+    <div class="ficha"><b>CAPES</b><p>Agência do MEC que avalia e financia a pós-graduação. Dá nota de 3 a 7 a cada programa a cada quatro anos; nota 3 é o mínimo para funcionar, e notas 6 e 7 indicam padrão internacional.</p></div>
+    <div class="ficha"><b>CNPq</b><p>Agência do MCTI. Financia IC, bolsas de produtividade, pós-doutorado e projetos de pesquisa.</p></div>
+    <div class="ficha"><b>FAPs</b><p>Fundações estaduais de amparo à pesquisa (FAPESP, FAPERJ, FAPEMIG...). Têm editais e valores próprios.</p></div>
+    <div class="ficha"><b>Plataforma Lattes</b><p>O currículo acadêmico nacional. Toda seleção, bolsa e concurso olha para ele. Mantenha atualizado desde a primeira IC.</p></div>
+    <div class="ficha"><b>Sucupira</b><p>Sistema onde os programas informam sua produção à CAPES. É também uma fonte pública para consultar programas e docentes.</p></div>
+    <div class="ficha"><b>Qualis</b><p>Classificação de periódicos usada na avaliação da CAPES. Pesa na escolha de onde publicar.</p></div>
+    <div class="ficha"><b>Orientador</b><p>Docente credenciado no programa que conduz a pesquisa. Em muitas seleções, ter o aceite de um orientador conta tanto quanto a prova.</p></div>
+    <div class="ficha"><b>Qualificação</b><p>Exame no meio do mestrado ou doutorado em que uma banca avalia o andamento antes da defesa.</p></div>
+    <div class="ficha"><b>Banca</b><p>Grupo de docentes que avalia a defesa. No doutorado inclui membros de fora da instituição.</p></div>
+    <div class="ficha"><b>Dedicação exclusiva</b><p>Regime docente das universidades públicas: 40 horas sem outro vínculo empregatício, com adicional salarial.</p></div>
+  </div>
+</section>
+
+<section id="regras">
+  <h2>05 · Regras não escritas</h2>
+  <h3 class="titulo">O que se aprende por fora</h3>
+  <p>Versão inicial, a ser revisada com as respostas do questionário e das entrevistas.</p>
+  <ol class="regras">
+    <li><b>Escolha a pessoa antes do programa.</b> Falar com um possível orientador antes da seleção é comum e esperado; mande um e-mail curto, com interesse concreto e o Lattes.</li>
+    <li><b>O Lattes é lido.</b> Apresentações em congresso de IC, monitorias e cursos contam. Registre tudo na hora, não no dia do edital.</li>
+    <li><b>Os editais têm calendário.</b> Seleções de mestrado e doutorado costumam abrir no segundo semestre para ingresso no ano seguinte. Anote as datas dos programas que interessam.</li>
+    <li><b>Aprovação não garante bolsa.</b> As bolsas são cotas do programa; pergunte quantas existem e qual o critério de distribuição.</li>
+    <li><b>Inglês é filtro.</b> Muitas seleções exigem proficiência em leitura; o doutorado sanduíche e o pós-doc pedem mais.</li>
+    <li><b>Publicar é parte do trabalho.</b> No doutorado, artigos costumam ser exigidos e pesam no pós-doc e no concurso.</li>
+    <li><b>Prazo é regra, não sugestão.</b> Programas com nota alta acompanham o tempo de titulação; atrasos afetam o programa e a bolsa.</li>
+    <li><b>Cuide da saúde.</b> Isolamento e incerteza são comuns na pós. Procure o coletivo de pós-graduandos e os serviços de apoio da universidade.</li>
+  </ol>
+</section>
+
+<section id="fora">
+  <h2>06 · Lá fora</h2>
+  <h3 class="titulo">Comparação rápida</h3>
+  <table>
+    <thead><tr><th></th><th>Brasil</th><th>EUA</th><th>Europa (Bolonha)</th></tr></thead>
+    <tbody>
+      <tr><td>Mestrado antes do doutorado</td><td>Usual (doutorado direto existe)</td><td>Não obrigatório; PhD entra da graduação</td><td>Usual (modelo 3+2+3)</td></tr>
+      <tr><td>Duração do doutorado</td><td>4 anos</td><td>5 a 6 anos, com disciplinas e exames</td><td>3 a 4 anos, foco na tese</td></tr>
+      <tr><td>Financiamento</td><td>Bolsa de agência pública</td><td>Assistência de ensino ou pesquisa paga pela universidade</td><td>Contrato de trabalho em vários países</td></tr>
+      <tr><td>Defesa</td><td>Pública, com banca</td><td>Comitê, em geral fechada</td><td>Varia: pública, com oponente</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Visão geral; cada país e área tem exceções. Será aprofundada no relatório final.</p>
+</section>
+
+<section id="sobre">
+  <h2>07 · Sobre</h2>
+  <h3 class="titulo">De onde vem este guia</h3>
+  <p>Este guia é o produto de um projeto de iniciação científica que estuda o percurso acadêmico no Brasil em três frentes: documentos (editais, regimentos, normas), dados públicos (CAPES e CNPq) e relatos (questionário e entrevistas, com aprovação de comitê de ética). O plano de trabalho está em <a href="https://github.com/saulofilho/o-rito/blob/main/plano/plano-de-trabalho.md">plano/plano-de-trabalho.md</a>, e o código e os dados ficam no <a href="https://github.com/saulofilho/o-rito">repositório do projeto</a>.</p>
+</section>
+</div>
+
+<footer>
+  <div class="wrap">
+    Fontes desta versão: FAQ CAPES (maio de 2026); editais PIBIC 2026 de IFB, CNEN, UFMG e UFV; Resolução CNE/CES nº 7/2017.<br>
+    Última revisão: 6 de dezembro de 2026. Conteúdo sob licença CC BY 4.0.
+  </div>
+</footer>
+</body>
+</html>
